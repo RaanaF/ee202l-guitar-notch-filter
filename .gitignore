@@ -1,0 +1,7 @@
+.DS_Store
+LTSpice/**/*.raw
+LTSpice/**/*.log
+LTSpice/**/*.net
+KiCad/*.kicad_prl
+KiCad/*-backups/
+KiCad/~*.lck
